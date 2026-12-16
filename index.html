@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GymTan.com | Look Good. Feel Great. Live Better.</title>
+<meta name="description" content="Discover fitness, gyms, personal trainers, sunless tanning, beauty, healthy living, workout tools and wellness resources at GymTan.com.">
+<meta name="keywords" content="gym, fitness, tanning, sunless tanning, beauty, wellness, workout, personal trainer, gym locator, healthy lifestyle, GymTan">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#101010">
+<link rel="canonical" href="https://gymtan.com/">
+<meta property="og:title" content="GymTan.com — Look Good. Feel Great. Live Better.">
+<meta property="og:description" content="Your global fitness, beauty and lifestyle destination.">
+<meta property="og:url" content="https://gymtan.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=85">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23101010'/%3E%3Ctext x='50' y='65' text-anchor='middle' font-size='43' font-weight='bold' fill='%23e9bc78'%3EGT%3C/text%3E%3C/svg%3E">
+
+<!--
+GYMTAN.COM
+Complete single-file website for GitHub Pages.
+No Firebase, required registration or paid API keys.
+Core directory search operates locally.
+Location searches open external map services.
+News and weather depend on external service availability.
+Photography is externally hosted.
+External services and images require live deployment testing.
+Review third-party commercial-use terms before monetization.
+Trademark clearance has not been independently verified.
+-->
+
+<style>
+:root{
+--bg:#101010;
+--panel:#191919;
+--panel2:#222222;
+--gold:#e9bc78;
+--goldlight:#ffe0a6;
+--white:#f7f5f1;
+--muted:#b8b5af;
+--border:rgba(255,255,255,.12);
+--green:#8ed3ae;
+--radius:20px;
+--shadow:0 18px 50px rgba(0,0,0,.28);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+img{max-width:100%;display:block}
+h1,h2,h3,h4,p{margin-top:0}
+h1,h2,h3{line-height:1.12}
+p{color:var(--muted)}
+h2{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(40px,5vw,66px);text-transform:uppercase;margin-bottom:14px}
+h3{font-size:21px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.container{width:min(1320px,92%);margin:auto}
+.section{padding:75px 0}
+.alt{background:#151515}
+.gold{color:var(--gold)}
+.small{font-size:13px}
+.muted{color:var(--muted)}
+.hidden{display:none!important}
+.heading{max-width:850px;margin-bottom:32px}
+.eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.grid2,.grid3,.grid4{display:grid;gap:20px}
+.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:11px;padding:13px 20px;font-size:14px;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:linear-gradient(120deg,var(--goldlight),var(--gold));color:#21180d}
+.secondary{background:#292929;border-color:var(--border);color:var(--white)}
+.outline{background:transparent;border-color:var(--gold);color:var(--gold)}
+.btn-small{padding:9px 13px;font-size:12px}
+.topbar{background:var(--gold);color:#21180d;text-align:center;padding:8px 12px;font-size:11px;font-weight:900;letter-spacing:1.8px}
+header{position:sticky;top:0;z-index:1000;background:rgba(16,16,16,.96);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
+.navbar{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:20px}
+.logo{font-size:32px;font-weight:900;letter-spacing:-1.8px;white-space:nowrap}
+.logo small{font-size:17px;color:#a5a5a5}
+nav{display:flex;align-items:center;gap:22px}
+nav a{font-size:13px;font-weight:700;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+#menuButton{display:none}
+.hero{min-height:690px;display:flex;align-items:center;position:relative;background-color:#202020;background-image:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.69) 42%,rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2600&q=90');background-size:cover;background-position:center}
+.hero-content{padding:85px 0 110px;max-width:800px}
+.hero h1{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(70px,9vw,135px);text-transform:uppercase;font-weight:800;letter-spacing:-1px;margin-bottom:22px}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p{font-size:clamp(17px,2vw,21px);color:#e2dfd8;max-width:620px}
+.hero-label{display:inline-block;border:1px solid rgba(233,188,120,.5);color:var(--gold);border-radius:30px;padding:8px 16px;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:22px}
+.hero-features{display:flex;flex-wrap:wrap;gap:18px;margin-top:28px;font-size:12px;color:#ddd}
+.quick-grid{position:relative;margin-top:-42px;z-index:2}
+.quick-card{padding:26px;background:linear-gradient(140deg,#28241f,#191919);border:1px solid rgba(233,188,120,.23);border-radius:18px;box-shadow:var(--shadow);transition:.2s}
+.quick-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.quick-card .symbol{font-size:35px;margin-bottom:12px}
+.quick-card strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:29px;text-transform:uppercase}
+.quick-card p{font-size:13px;margin-bottom:0}
+.livebar{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-top:30px;padding:18px 22px;border:1px solid var(--border);border-radius:15px;background:var(--panel);font-size:13px}
+.live-dot{display:inline-block;width:9px;height:9px;background:var(--green);border-radius:50%;margin-right:8px}
+.photo-card{overflow:hidden;border:1px solid var(--border);border-radius:var(--radius);background:var(--panel);box-shadow:var(--shadow)}
+.photo-card img{width:100%;height:235px;object-fit:cover}
+.photo-body{padding:25px}
+.photo-body p{font-size:14px}
+.image-banner{min-height:410px;border-radius:25px;background-size:cover;background-position:center;display:flex;align-items:flex-end;overflow:hidden}
+.image-banner-content{padding:40px;background:linear-gradient(0deg,rgba(0,0,0,.94),rgba(0,0,0,.05));width:100%}
+.image-banner h2{max-width:700px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}
+input,select,textarea{width:100%;background:#111;color:var(--white);border:1px solid var(--border);border-radius:10px;padding:13px;min-height:48px;color-scheme:dark}
+input::placeholder,textarea::placeholder{color:#aaa}
+textarea{resize:vertical;min-height:100px}
+.field{margin-bottom:16px}
+.status{font-size:13px;color:var(--muted);margin:14px 0;overflow-wrap:anywhere}
+.search-row{display:flex;gap:10px}
+.search-row input{min-width:0}
+.result{border:1px solid rgba(233,188,120,.22);background:#121212;border-radius:13px;padding:20px;margin-top:18px;overflow-wrap:anywhere}
+.result-number{font-family:"Barlow Condensed",sans-serif;font-size:56px;color:var(--gold);font-weight:700;line-height:1.2}
+.filterbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.filter{background:#222;border:1px solid var(--border);color:var(--muted);padding:9px 16px;border-radius:30px;font-size:12px;font-weight:800}
+.filter.active{background:var(--gold);color:#21180d;border-color:var(--gold)}
+.resource{position:relative;display:flex;flex-direction:column}
+.resource h3{padding-right:35px}
+.resource p{font-size:13px;flex:1}
+.category{font-size:10px;font-weight:800;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+.favorite{position:absolute;right:15px;top:15px;border:1px solid var(--border);background:#101010;color:var(--muted);width:36px;height:36px;border-radius:9px;font-size:20px}
+.favorite.saved{color:var(--gold)}
+.news-card{display:flex;flex-direction:column;min-height:200px}
+.news-card h3{font-size:17px;line-height:1.4;margin:12px 0}
+.news-card a{margin-top:auto;color:var(--gold);font-weight:800;font-size:13px}
+.news-date{font-size:11px;color:var(--muted)}
+.timer{font-family:"Barlow Condensed",sans-serif;font-size:85px;line-height:1.2;font-weight:700;color:var(--gold);text-align:center;margin:15px 0;font-variant-numeric:tabular-nums}
+.progress-track{height:9px;border-radius:20px;background:#333;overflow:hidden;margin:12px 0}
+.progress-fill{height:100%;background:var(--gold);width:0;transition:width .2s}
+.log-entry{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);font-size:13px}
+details{background:#1a1a1a;border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer}
+details p{margin:14px 0 0}
+.callout{border:1px solid rgba(233,188,120,.3);border-radius:25px;background:linear-gradient(130deg,#34291d,#191919);padding:40px}
+.network{display:block;padding:20px;border:1px solid var(--border);border-radius:14px;background:var(--panel)}
+.network:hover{border-color:var(--gold)}
+.network strong{display:block;color:var(--gold);margin-bottom:5px}
+.network span{font-size:12px;color:var(--muted)}
+footer{background:#090909;padding:60px 0 25px;border-top:1px solid var(--border)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+.footer-grid h4{color:var(--gold);margin-bottom:15px}
+.footer-grid a:not(.logo){display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+.footer-bottom{border-top:1px solid var(--border);margin-top:30px;padding-top:25px;font-size:12px;color:var(--muted)}
+.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:var(--gold);color:#21180d;border-radius:12px;padding:14px 22px;font-weight:800;z-index:3000;max-width:90%;text-align:center;box-shadow:var(--shadow)}
+.backtop{position:fixed;right:20px;bottom:20px;border:0;background:var(--gold);color:#21180d;border-radius:10px;width:44px;height:44px;font-weight:900;z-index:900}
+.skip{position:absolute;top:-100px;left:15px;background:var(--gold);color:#111;padding:12px;z-index:9999}
+.skip:focus{top:10px}
+@media(max-width:1050px){
+nav{gap:12px}
+nav a{font-size:12px}
+.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:800px){
+#menuButton{display:inline-flex}
+nav{display:none;position:absolute;top:80px;left:0;right:0;background:#111;padding:25px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--border)}
+nav.open{display:flex}
+nav a{font-size:15px;padding:7px}
+.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero{min-height:620px}
+}
+@media(max-width:550px){
+.section{padding:48px 0}
+.grid2,.grid3{grid-template-columns:1fr}
+.grid4{gap:10px}
+.hero h1{font-size:70px}
+.hero-content{padding:60px 0 90px}
+.hero .btn{width:100%}
+.quick-card{padding:18px}
+.quick-card strong{font-size:24px}
+.card{padding:20px}
+.search-row{flex-direction:column}
+.photo-card img{height:210px}
+.callout,.image-banner-content{padding:24px}
+.logo{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+FITNESS • BEAUTY • WELLNESS • LIFESTYLE
+</div>
+
+<header>
+<div class="container navbar">
+<a class="logo" href="#" aria-label="GymTan home">GYM<span class="gold">TAN</span><small>.COM</small></a>
+
+<nav id="navigation" aria-label="Main navigation">
+<a href="#locator">Find a Gym</a>
+<a href="#beauty">Beauty & Tan</a>
+<a href="#workouts">Workouts</a>
+<a href="#tools">Fitness Tools</a>
+<a href="#news">News</a>
+<a href="#directory">Directory</a>
+<a href="#travel">Travel</a>
+</nav>
+
+<button id="menuButton" class="btn secondary" aria-expanded="false" aria-label="Toggle menu">☰ Menu</button>
+</div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<div class="hero-label">THE GLOBAL LIFESTYLE DESTINATION</div>
+
+<h1>Look Good.<span>Feel Great.</span>Live Better.</h1>
+
+<p>Discover your world of fitness, beauty, confidence and healthy living. Everything you need to build a lifestyle that feels right for you.</p>
+
+<div class="actions">
+<a href="#locator" class="btn primary">Find a Gym Near You →</a>
+<a href="#workouts" class="btn outline">Explore Fitness</a>
+</div>
+
+<div class="hero-features">
+<span>✓ Free Access</span>
+<span>✓ Worldwide Resources</span>
+<span>✓ No Registration</span>
+<span>✓ All Fitness Levels</span>
+</div>
+</div>
+</div>
+</section>
+
+<div class="container quick-grid">
+<div class="grid4">
+
+<a href="#locator" class="quick-card">
+<div class="symbol">🏋️</div>
+<strong>Fitness</strong>
+<p>Find gyms, trainers and places to get active.</p>
+</a>
+
+<a href="#beauty" class="quick-card">
+<div class="symbol">☀️</div>
+<strong>Beauty & Tan</strong>
+<p>Discover skincare and sunless tanning.</p>
+</a>
+
+<a href="#tools" class="quick-card">
+<div class="symbol">💪</div>
+<strong>Wellness</strong>
+<p>Free tools to support your fitness goals.</p>
+</a>
+
+<a href="#lifestyle" class="quick-card">
+<div class="symbol">🌴</div>
+<strong>Lifestyle</strong>
+<p>Explore active living, fashion and travel.</p>
+</a>
+
+</div>
+
+<div class="livebar">
+<strong class="gold"><span class="live-dot"></span>GYMTAN LIVE</strong>
+<span id="clock">Loading local time...</span>
+<span id="liveWeather">Weather: choose your location</span>
+<a href="#news" class="gold">Latest Fitness News →</a>
+</div>
+</div>
+
+<section class="section" id="locator">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Discover your neighborhood</span>
+<h2>Find Your <span class="gold">Fitness Destination</span></h2>
+<p>Search for gyms, fitness centers, personal trainers, beauty salons and wellness businesses anywhere in the world.</p>
+</div>
+
+<div class="grid2">
+
+<div class="card">
+<h3>Worldwide Business Locator</h3>
+
+<form id="locatorForm">
+
+<div class="field">
+<label for="businessType">What are you looking for?</label>
+<select id="businessType">
+<option value="gyms and fitness centers">Gyms & Fitness Centers</option>
+<option value="personal trainers">Personal Trainers</option>
+<option value="sunless spray tanning salons">Sunless Tanning Salons</option>
+<option value="beauty salons">Beauty Salons</option>
+<option value="yoga studios">Yoga Studios</option>
+<option value="Pilates studios">Pilates Studios</option>
+<option value="fitness equipment stores">Fitness Equipment</option>
+<option value="swimming pools">Swimming Pools</option>
+<option value="wellness spas">Wellness Spas</option>
+<option value="healthy restaurants">Healthy Restaurants</option>
+<option value="fitness resorts">Fitness Resorts</option>
+<option value="outdoor fitness parks">Outdoor Fitness Parks</option>
+</select>
+</div>
+
+<div class="field">
+<label for="locationInput">City, ZIP code or destination</label>
+<input id="locationInput" maxlength="150" placeholder="Enter city or ZIP code">
+</div>
+
+<div class="actions">
+<button class="btn primary" type="submit">Search Businesses</button>
+<button class="btn secondary" type="button" id="gpsButton">Use My Location</button>
+</div>
+
+</form>
+
+<div class="status" id="locatorStatus" role="status">
+Enter a destination or search near your current location.
+</div>
+
+<div class="result hidden" id="locatorResults">
+<h3 id="locatorTitle"></h3>
+<p class="small">Choose a search provider to view current business listings, addresses, reviews and directions.</p>
+<div class="actions">
+<a id="googleMapLink" class="btn primary" target="_blank" rel="noopener noreferrer">Google Maps</a>
+<a id="appleMapLink" class="btn secondary" target="_blank" rel="noopener noreferrer">Apple Maps</a>
+<a id="bingMapLink" class="btn secondary" target="_blank" rel="noopener noreferrer">Bing Maps</a>
+<a id="webSearchLink" class="btn outline" target="_blank" rel="noopener noreferrer">Web Search</a>
+</div>
+</div>
+
+<p class="small" style="margin-top:20px">Search links are generated directly without a third-party search API. Actual business listings are displayed by the selected map provider. Confirm prices, hours and availability with the business.</p>
+
+</div>
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1500&q=88" alt="Modern fitness center with professional exercise equipment" loading="lazy">
+<div class="photo-body">
+<span class="eyebrow">Your fitness journey</span>
+<h3>Find the Right Place to Train</h3>
+<p>From local neighborhood gyms to premium health clubs, discover fitness facilities that suit your needs, budget and lifestyle.</p>
+<div class="actions">
+<a href="https://www.planetfitness.com/" target="_blank" rel="noopener noreferrer" class="btn secondary btn-small">Planet Fitness</a>
+<a href="https://www.anytimefitness.com/" target="_blank" rel="noopener noreferrer" class="btn secondary btn-small">Anytime Fitness</a>
+<a href="https://www.lifetime.life/" target="_blank" rel="noopener noreferrer" class="btn secondary btn-small">Life Time</a>
+<a href="https://www.ymca.org/" target="_blank" rel="noopener noreferrer" class="btn secondary btn-small">YMCA</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section alt" id="lifestyle">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">A lifestyle built around you</span>
+<h2>Discover <span class="gold">Your Potential</span></h2>
+<p>Explore the activities, products and experiences that support an active and confident lifestyle.</p>
+</div>
+
+<div class="grid4">
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=85" alt="Athlete strength training" loading="lazy">
+<div class="photo-body">
+<h3>Strength & Fitness</h3>
+<p>Build strength, improve mobility and discover exercise resources.</p>
+<a class="btn primary btn-small" href="#workouts">Explore Workouts</a>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85" alt="Premium skincare and beauty products" loading="lazy">
+<div class="photo-body">
+<h3>Beauty & Skincare</h3>
+<p>Explore skincare, grooming and sunless tanning resources.</p>
+<a class="btn primary btn-small" href="#beauty">Discover Beauty</a>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85" alt="Fresh colorful vegetable meal" loading="lazy">
+<div class="photo-body">
+<h3>Healthy Eating</h3>
+<p>Discover balanced meals, nutrition education and recipes.</p>
+<a class="btn primary btn-small" href="#nutrition">Explore Nutrition</a>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85" alt="Relaxing premium wellness spa" loading="lazy">
+<div class="photo-body">
+<h3>Wellness & Recovery</h3>
+<p>Make time for relaxation, sleep, recovery and wellbeing.</p>
+<a class="btn primary btn-small" href="#wellness">Explore Wellness</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="beauty">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Confidence starts with care</span>
+<h2>Beauty. Skincare. <span class="gold">Sunless Glow.</span></h2>
+<p>Discover beauty resources for every skin tone, age and lifestyle.</p>
+</div>
+
+<div class="grid2">
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=1500&q=88" alt="Skincare and personal care products" loading="lazy">
+<div class="photo-body">
+<h3>Discover Sunless Tanning</h3>
+<p>Explore cosmetic self-tanning lotions, professional spray tanning and bronzing products without deliberately exposing your skin to ultraviolet tanning radiation.</p>
+<div class="actions">
+<button class="btn primary" data-find="sunless spray tanning salons">Find Sunless Tanning</button>
+<a class="btn secondary" href="https://www.fda.gov/cosmetics/cosmetic-products/sunless-tanners-bronzers" target="_blank" rel="noopener noreferrer">FDA Information</a>
+</div>
+</div>
+</div>
+
+<div class="card">
+<span class="eyebrow">Skin health comes first</span>
+<h3>Beauty Without Unnecessary UV Exposure</h3>
+<p>UV tanning from the sun or tanning beds increases skin cancer risk and contributes to premature skin aging. A tan is not a sign of healthy skin.</p>
+
+<details open>
+<summary>Sunless tanning products</summary>
+<p>Cosmetic self-tanners can change the appearance of the skin without UV tanning. Follow product instructions and avoid inhaling spray products or exposing eyes and mucous membranes.</p>
+</details>
+
+<details>
+<summary>Daily sun protection</summary>
+<p>Use shade, protective clothing and broad-spectrum sunscreen with SPF 30 or higher. Reapply sunscreen according to its label, particularly after swimming or sweating.</p>
+</details>
+
+<details>
+<summary>Does a sunless tan protect against sunlight?</summary>
+<p>Generally, no. A self-tanning product does not provide meaningful sun protection unless it also contains appropriately labeled sunscreen ingredients.</p>
+</details>
+
+<details>
+<summary>Professional skincare</summary>
+<p>Consult a qualified dermatologist for concerns about skin changes, unusual moles, persistent irritation or skin conditions.</p>
+</details>
+
+<div class="actions">
+<a class="btn secondary" href="https://www.aad.org/public" target="_blank" rel="noopener noreferrer">Dermatology Resources</a>
+<a class="btn secondary" href="https://www.skincancer.org/" target="_blank" rel="noopener noreferrer">Skin Cancer Foundation</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section alt" id="workouts">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Move at your own pace</span>
+<h2>Your Personal <span class="gold">Workout Builder</span></h2>
+<p>Create a general exercise session based on your preferences. No account, subscription or external AI service is required.</p>
+</div>
+
+<div class="grid2">
+
+<div class="card">
+<h3>Build a Workout</h3>
+
+<form id="workoutForm">
+
+<div class="field">
+<label for="fitnessLevel">Fitness experience</label>
+<select id="fitnessLevel">
+<option value="beginner">Beginner</option>
+<option value="intermediate">Intermediate</option>
+<option value="advanced">Experienced</option>
+</select>
+</div>
+
+<div class="field">
+<label for="workoutGoal">Workout focus</label>
+<select id="workoutGoal">
+<option value="strength">General Strength</option>
+<option value="cardio">Cardiovascular Fitness</option>
+<option value="mobility">Mobility & Flexibility</option>
+<option value="balanced">Balanced Full Body</option>
+</select>
+</div>
+
+<div class="field">
+<label for="workoutPlace">Available equipment</label>
+<select id="workoutPlace">
+<option value="home">Home — Minimal Equipment</option>
+<option value="gym">Gym — Exercise Equipment</option>
+</select>
+</div>
+
+<div class="field">
+<label for="workoutMinutes">Session length</label>
+<select id="workoutMinutes">
+<option value="15">15 Minutes</option>
+<option value="20">20 Minutes</option>
+<option value="30" selected>30 Minutes</option>
+<option value="45">45 Minutes</option>
+<option value="60">60 Minutes</option>
+</select>
+</div>
+
+<button type="submit" class="btn primary">Generate My Workout</button>
+</form>
+
+<p class="small" style="margin-top:20px">General educational routines only. Adapt activity to your abilities, medical conditions and professional guidance. Stop if you experience concerning symptoms.</p>
+</div>
+
+<div class="card">
+<h3>Your Workout Plan</h3>
+<div id="workoutOutput" class="result" aria-live="polite">
+<p>Choose your preferences and generate a workout to begin.</p>
+</div>
+
+<div class="actions" style="margin-top:18px">
+<button class="btn secondary" id="copyWorkout">Copy Workout</button>
+<button class="btn secondary" id="shareWorkout">Share Workout</button>
+</div>
+</div>
+
+</div>
+
+<div class="grid3" style="margin-top:25px">
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85" alt="Fitness exercise session" loading="lazy">
+<div class="photo-body">
+<h3>Home Workouts</h3>
+<p>Discover beginner-friendly movement and bodyweight exercise instruction.</p>
+<a href="https://www.youtube.com/results?search_query=beginner+low+impact+home+workout" target="_blank" rel="noopener noreferrer" class="btn secondary">Find Videos</a>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1100&q=85" alt="Strength training equipment" loading="lazy">
+<div class="photo-body">
+<h3>Gym Training</h3>
+<p>Explore strength training techniques and exercise equipment instruction.</p>
+<a href="https://www.acefitness.org/resources/everyone/exercise-library/" target="_blank" rel="noopener noreferrer" class="btn secondary">Exercise Library</a>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1100&q=85" alt="Yoga and flexibility exercise" loading="lazy">
+<div class="photo-body">
+<h3>Yoga & Mobility</h3>
+<p>Explore gentle movement, flexibility and relaxation.</p>
+<a href="https://www.youtube.com/results?search_query=gentle+beginner+yoga+mobility" target="_blank" rel="noopener noreferrer" class="btn secondary">Find Classes</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="tools">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Free tools for everyday living</span>
+<h2>Fitness <span class="gold">Command Center</span></h2>
+<p>Practical calculators, workout timers and activity tracking tools that operate directly in your browser.</p>
+</div>
+
+<div class="grid2">
+
+<div class="card">
+<h3>Adult BMI Calculator</h3>
+<p class="small">A general screening measurement, not a diagnosis or a measure of personal worth or fitness.</p>
+
+<form id="bmiForm">
+
+<div class="field">
+<label for="bmiWeight">Weight in pounds</label>
+<input type="number" id="bmiWeight" min="50" max="1000" step=".1" required placeholder="Weight">
+</div>
+
+<div class="grid2">
+<div class="field">
+<label for="heightFeet">Height — Feet</label>
+<input type="number" id="heightFeet" min="3" max="8" required placeholder="Feet">
+</div>
+
+<div class="field">
+<label for="heightInches">Additional inches</label>
+<input type="number" id="heightInches" min="0" max="11.9" step=".1" required placeholder="Inches">
+</div>
+</div>
+
+<button class="btn primary" type="submit">Calculate BMI</button>
+</form>
+
+<div id="bmiResult" class="result" aria-live="polite">Your result will appear here.</div>
+</div>
+
+<div class="card">
+<h3>Daily Energy Estimate</h3>
+<p class="small">An approximate adult maintenance energy calculation using the Mifflin-St Jeor equation.</p>
+
+<form id="calorieForm">
+
+<div class="grid2">
+
+<div class="field">
+<label for="calorieAge">Age</label>
+<input type="number" id="calorieAge" min="18" max="100" required>
+</div>
+
+<div class="field">
+<label for="calorieSex">Equation coefficient</label>
+<select id="calorieSex">
+<option value="5">Male</option>
+<option value="-161">Female</option>
+</select>
+</div>
+
+<div class="field">
+<label for="calorieWeight">Weight in pounds</label>
+<input type="number" id="calorieWeight" min="50" max="1000" step=".1" required>
+</div>
+
+<div class="field">
+<label for="calorieHeight">Height in total inches</label>
+<input type="number" id="calorieHeight" min="36" max="96" step=".1" required>
+</div>
+
+</div>
+
+<div class="field">
+<label for="activityLevel">Typical activity level</label>
+<select id="activityLevel">
+<option value="1.2">Mostly Sedentary</option>
+<option value="1.375">Lightly Active</option>
+<option value="1.55">Moderately Active</option>
+<option value="1.725">Very Active</option>
+</select>
+</div>
+
+<button class="btn primary" type="submit">Estimate Daily Energy</button>
+</form>
+
+<div id="calorieResult" class="result" aria-live="polite">Your estimate will appear here.</div>
+
+<p class="small" style="margin-top:15px">Not intended for children, pregnancy, breastfeeding or individualized medical nutrition planning. Actual energy requirements vary.</p>
+</div>
+
+<div class="card">
+<h3>Workout & Rest Timer</h3>
+<p>Set a timer for exercise, stretching or rest intervals.</p>
+
+<div class="grid2">
+
+<div class="field">
+<label for="timerMinutes">Minutes</label>
+<input id="timerMinutes" type="number" min="0" max="120" value="1">
+</div>
+
+<div class="field">
+<label for="timerSeconds">Seconds</label>
+<input id="timerSeconds" type="number" min="0" max="59" value="0">
+</div>
+
+</div>
+
+<div class="timer" id="timerDisplay" role="timer">01:00</div>
+
+<div class="progress-track">
+<div class="progress-fill" id="timerProgress"></div>
+</div>
+
+<div class="actions">
+<button class="btn primary" id="startTimer">Start</button>
+<button class="btn secondary" id="pauseTimer">Pause</button>
+<button class="btn secondary" id="resetTimer">Reset</button>
+</div>
+
+<div class="status" id="timerStatus" role="status">Ready to begin.</div>
+</div>
+
+<div class="card">
+<h3>Personal Activity Journal</h3>
+<p class="small">Record your activity. Entries remain in this browser and are not submitted to GymTan.com.</p>
+
+<form id="activityForm">
+
+<div class="field">
+<label for="activityDate">Date</label>
+<input type="date" id="activityDate" required>
+</div>
+
+<div class="field">
+<label for="activityName">Activity</label>
+<select id="activityName">
+<option>Walking</option>
+<option>Strength Training</option>
+<option>Swimming</option>
+<option>Cycling</option>
+<option>Yoga</option>
+<option>Running</option>
+<option>Pickleball</option>
+<option>Golf</option>
+<option>Other Activity</option>
+</select>
+</div>
+
+<div class="field">
+<label for="activityMinutes">Minutes completed</label>
+<input type="number" id="activityMinutes" min="1" max="1440" required>
+</div>
+
+<button type="submit" class="btn primary">Save Activity</button>
+</form>
+
+<div class="result">
+<strong id="activityTotal">0 minutes recorded</strong>
+<div id="activityLog" style="max-height:220px;overflow:auto"></div>
+</div>
+
+<div class="actions" style="margin-top:15px">
+<button class="btn secondary btn-small" id="exportActivity">Export Journal</button>
+<button class="btn secondary btn-small" id="clearActivity">Clear Journal</button>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section alt" id="weather">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Know before you go</span>
+<h2>Weather & <span class="gold">UV Awareness</span></h2>
+<p>Check outdoor conditions before walking, running or exercising outside.</p>
+</div>
+
+<div class="grid2">
+
+<div class="card">
+
+<form id="weatherForm">
+<label for="weatherCity">City or postal code</label>
+<div class="search-row">
+<input id="weatherCity" required maxlength="100" placeholder="Enter your city">
+<button class="btn primary" type="submit">Check Weather</button>
+</div>
+</form>
+
+<div class="actions" style="margin-top:15px">
+<button id="weatherGPS" class="btn secondary">My Location</button>
+<button id="weatherUnits" class="btn secondary">Switch to °C</button>
+</div>
+
+<div id="weatherStatus" class="status" role="status">Choose a location to view conditions.</div>
+
+<div id="weatherOutput" class="result">
+<h3>Outdoor Conditions</h3>
+<div class="result-number">--°</div>
+<p>Temperature and UV information will appear here.</p>
+</div>
+
+<div class="actions" style="margin-top:15px">
+<a id="weatherFallback" class="btn outline" href="https://www.weather.com/" target="_blank" rel="noopener noreferrer">External Weather Search</a>
+</div>
+
+<p class="small" style="margin-top:15px">Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" class="gold">Open-Meteo</a>. The UV reading is the forecast daily maximum, not a live UV sensor measurement.</p>
+
+</div>
+
+<div class="card">
+<h3>UV Index Guide</h3>
+
+<div class="log-entry"><strong>0–2</strong><span style="color:#9edb83">Low</span></div>
+<div class="log-entry"><strong>3–5</strong><span style="color:#f4d76a">Moderate</span></div>
+<div class="log-entry"><strong>6–7</strong><span style="color:#ffae63">High</span></div>
+<div class="log-entry"><strong>8–10</strong><span style="color:#ff8585">Very High</span></div>
+<div class="log-entry"><strong>11+</strong><span style="color:#d4a5ff">Extreme</span></div>
+
+<p style="margin-top:20px">Protect your skin and eyes, especially when the UV index is 3 or higher. Low UV levels do not eliminate all risk.</p>
+
+<p>Check local heat, air quality and severe weather alerts before exercising outdoors.</p>
+
+<div class="actions">
+<a class="btn secondary" href="https://www.epa.gov/sunsafety/uv-index-scale-0" target="_blank" rel="noopener noreferrer">EPA UV Guidance</a>
+<a class="btn secondary" href="https://www.airnow.gov/" target="_blank" rel="noopener noreferrer">Air Quality</a>
+<a class="btn secondary" href="https://www.weather.gov/" target="_blank" rel="noopener noreferrer">U.S. Weather Alerts</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="nutrition">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Fuel your lifestyle</span>
+<h2>Nutrition & <span class="gold">Healthy Living</span></h2>
+</div>
+
+<div class="grid2">
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1500&q=88" alt="Fresh nutritious food ingredients" loading="lazy">
+<div class="photo-body">
+<h3>Eat Well. Live Well.</h3>
+<p>Explore balanced nutrition, varied foods, hydration and sustainable eating habits without extreme diets or unrealistic promises.</p>
+<div class="actions">
+<a class="btn primary" href="https://www.myplate.gov/" target="_blank" rel="noopener noreferrer">Nutrition Resources</a>
+<a class="btn secondary" href="https://www.v8l.com/" target="_blank" rel="noopener noreferrer">Visit V8L.com</a>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3>Healthy Recipe Finder</h3>
+
+<form id="recipeForm">
+<div class="field">
+<label for="recipeType">Choose a meal</label>
+<select id="recipeType">
+<option>Balanced breakfast</option>
+<option>Vegetable lunch</option>
+<option>High fiber dinner</option>
+<option>Vegetarian meal</option>
+<option>Mediterranean meal</option>
+<option>Simple healthy snacks</option>
+<option>Budget friendly balanced meals</option>
+</select>
+</div>
+
+<div class="field">
+<label for="recipeIngredient">Optional ingredient</label>
+<input id="recipeIngredient" maxlength="100" placeholder="Chicken, beans, vegetables...">
+</div>
+
+<button type="submit" class="btn primary">Find Recipes</button>
+</form>
+
+<div id="recipeResults" class="result hidden">
+<p>Explore recipes from established recipe and nutrition resources.</p>
+<div class="actions">
+<a id="recipeGoogle" class="btn primary" target="_blank" rel="noopener noreferrer">Search Recipes</a>
+<a id="recipeVideo" class="btn secondary" target="_blank" rel="noopener noreferrer">Recipe Videos</a>
+</div>
+</div>
+
+<hr style="border:0;border-top:1px solid var(--border);margin:25px 0">
+
+<h3>Nutrition Education</h3>
+
+<div class="actions">
+<a class="btn secondary btn-small" href="https://www.eatright.org/" target="_blank" rel="noopener noreferrer">Academy of Nutrition</a>
+<a class="btn secondary btn-small" href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener noreferrer">USDA FoodData Central</a>
+<a class="btn secondary btn-small" href="https://www.nutrition.gov/" target="_blank" rel="noopener noreferrer">Nutrition.gov</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section alt" id="news">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Stay informed</span>
+<h2>Fitness & Lifestyle <span class="gold">Live News</span></h2>
+<p>Discover recent headlines covering exercise, beauty, wellness and the fitness industry.</p>
+</div>
+
+<div class="filterbar" id="newsFilters">
+<button class="filter active" data-topic="fitness wellness">All News</button>
+<button class="filter" data-topic="fitness industry gym">Fitness Industry</button>
+<button class="filter" data-topic="exercise research">Exercise</button>
+<button class="filter" data-topic="skincare beauty">Beauty</button>
+<button class="filter" data-topic="nutrition wellness">Nutrition</button>
+<button class="filter" data-topic="fitness technology">Technology</button>
+</div>
+
+<div class="actions" style="margin-bottom:20px">
+<button id="refreshNews" class="btn secondary btn-small">Refresh Headlines</button>
+<span class="status" id="newsStatus" role="status">Loading headlines...</span>
+</div>
+
+<div id="newsGrid" class="grid4" aria-live="polite"></div>
+
+<div class="actions" style="margin-top:25px">
+<a id="moreNews" href="https://news.google.com/search?q=fitness%20wellness" class="btn primary" target="_blank" rel="noopener noreferrer">More Current Headlines →</a>
+</div>
+
+<p class="small" style="margin-top:20px">Headlines refresh approximately every 15 minutes while this page is open. External feed availability varies. Articles belong to their respective publishers. Headlines are not independently verified medical recommendations.</p>
+
+</div>
+</section>
+
+<section class="section" id="daily">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Something new every day</span>
+<h2>Today's <span class="gold">Lifestyle Picks</span></h2>
+<p id="dailyDate"></p>
+</div>
+
+<div class="grid4" id="dailyGrid"></div>
+
+<p class="small" style="margin-top:20px">Daily selections rotate from our resource directory. They are not paid rankings or independently tested recommendations.</p>
+
+</div>
+</section>
+
+<section class="section alt" id="wellness">
+<div class="container">
+
+<div class="image-banner" style="background-image:url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=2200&q=90')">
+<div class="image-banner-content">
+<span class="eyebrow">Make time for yourself</span>
+<h2>Balance Your Body. <span class="gold">Restore Your Mind.</span></h2>
+<p>Discover relaxation, recovery, sleep and sustainable healthy habits.</p>
+<a href="https://www.v8l.com/" class="btn primary" target="_blank" rel="noopener noreferrer">Explore V8L Wellness</a>
+</div>
+</div>
+
+<div class="grid3" style="margin-top:25px">
+
+<div class="card">
+<h3>😴 Better Sleep</h3>
+<p>Discover information about healthy sleep habits and consistent daily routines.</p>
+<a href="https://www.nhlbi.nih.gov/health/sleep" class="btn secondary" target="_blank" rel="noopener noreferrer">Sleep Resources</a>
+</div>
+
+<div class="card">
+<h3>🧘 Mindful Living</h3>
+<p>Explore meditation, relaxation and stress-management resources.</p>
+<a href="https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety" class="btn secondary" target="_blank" rel="noopener noreferrer">Mindfulness Resources</a>
+</div>
+
+<div class="card">
+<h3>🚶 Everyday Movement</h3>
+<p>Discover ways to incorporate physical activity into everyday life.</p>
+<a href="https://health.gov/moveyourway" class="btn secondary" target="_blank" rel="noopener noreferrer">Move Your Way</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="fashion">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Train in your own style</span>
+<h2>Fitness Fashion & <span class="gold">Equipment</span></h2>
+<p>Explore activewear, footwear, home fitness equipment and exercise accessories.</p>
+</div>
+
+<div class="grid3">
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85" alt="Contemporary clothing and personal style" loading="lazy">
+<div class="photo-body">
+<h3>Activewear & Style</h3>
+<div class="actions">
+<a href="https://www.nike.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Nike</a>
+<a href="https://www.adidas.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Adidas</a>
+<a href="https://shop.lululemon.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Lululemon</a>
+<a href="https://www.gymshark.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Gymshark</a>
+</div>
+</div>
+</div>
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=85" alt="Athletic footwear" loading="lazy">
+<div class="photo-body">
+<h3>Athletic Footwear</h3>
+<div class="actions">
+<a href="https://www.newbalance.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">New Balance</a>
+<a href="https://www.hoka.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">HOKA</a>
+<a href="https://www.brooksrunning.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Brooks</a>
+<a href="https://www.asics.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">ASICS</a>
+</div>
+</div>
+</div>
+
+<div class="photo-card">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" alt="Fitness training equipment" loading="lazy">
+<div class="photo-body">
+<h3>Home Gym Equipment</h3>
+<div class="actions">
+<a href="https://www.roguefitness.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Rogue Fitness</a>
+<a href="https://www.onepeloton.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">Peloton</a>
+<a href="https://www.nordictrack.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">NordicTrack</a>
+<a href="https://www.dickssportinggoods.com/" class="btn secondary btn-small" target="_blank" rel="noopener noreferrer">DICK'S</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="card" style="margin-top:25px">
+<h3>Fitness Product Search</h3>
+
+<form id="productForm">
+<div class="search-row">
+<input id="productInput" maxlength="150" required placeholder="Search exercise bikes, shoes, dumbbells, activewear...">
+<button type="submit" class="btn primary">Find Products</button>
+</div>
+</form>
+
+<div id="productResults" class="result hidden">
+<div class="actions">
+<a id="shoppingLink" class="btn primary" target="_blank" rel="noopener noreferrer">Google Shopping</a>
+<a id="amazonLink" class="btn secondary" target="_blank" rel="noopener noreferrer">Amazon</a>
+<a id="reviewLink" class="btn secondary" target="_blank" rel="noopener noreferrer">Search Reviews</a>
+</div>
+</div>
+
+<p class="small" style="margin-top:15px">Product prices and availability are supplied by external retailers. GymTan does not process purchases or payments.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section alt" id="travel">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Live actively. Travel beautifully.</span>
+<h2>Fitness & Wellness <span class="gold">Travel</span></h2>
+<p>Discover wellness resorts, active vacations, spas and fitness destinations worldwide.</p>
+</div>
+
+<div class="grid3">
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=88" alt="Luxury tropical resort pool" loading="lazy">
+<div class="photo-body">
+<h3>Luxury Wellness Resorts</h3>
+<p>Discover spa retreats and relaxing resort experiences.</p>
+<button class="btn primary btn-small" data-travel="luxury wellness resorts">Explore Resorts</button>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=88" alt="Scenic outdoor travel destination" loading="lazy">
+<div class="photo-body">
+<h3>Outdoor Adventures</h3>
+<p>Explore hiking, walking and active travel experiences.</p>
+<button class="btn primary btn-small" data-travel="active hiking vacations">Explore Adventures</button>
+</div>
+</article>
+
+<article class="photo-card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=88" alt="Tropical beach with clear blue water" loading="lazy">
+<div class="photo-body">
+<h3>Beachside Wellness</h3>
+<p>Discover coastal destinations for relaxation and recreation.</p>
+<button class="btn primary btn-small" data-travel="beach wellness resorts">Explore Beaches</button>
+</div>
+</article>
+
+</div>
+
+<div class="card" style="margin-top:25px">
+<h3>Find Your Wellness Destination</h3>
+
+<form id="travelForm">
+
+<div class="grid2">
+
+<div class="field">
+<label for="travelLocation">Destination</label>
+<input id="travelLocation" required maxlength="120" placeholder="Las Vegas, Aruba, Miami, Bali...">
+</div>
+
+<div class="field">
+<label for="travelType">Experience</label>
+<select id="travelType">
+<option>Wellness resorts</option>
+<option>Fitness retreats</option>
+<option>Yoga retreats</option>
+<option>Luxury spas</option>
+<option>Active hiking vacations</option>
+<option>Beach wellness resorts</option>
+<option>Hotels with fitness centers</option>
+</select>
+</div>
+
+</div>
+
+<button type="submit" class="btn primary">Discover Destinations</button>
+</form>
+
+<div id="travelResults" class="result hidden">
+<div class="actions">
+<a id="travelGoogle" class="btn primary" target="_blank" rel="noopener noreferrer">Search Destinations</a>
+<a id="travelMaps" class="btn secondary" target="_blank" rel="noopener noreferrer">View on Maps</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="directory">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Your global lifestyle directory</span>
+<h2>Discover <span class="gold">Fitness & Beauty Brands</span></h2>
+<p>Search our built-in directory of fitness, beauty, nutrition, wellness and lifestyle resources. No external search API is required.</p>
+</div>
+
+<div class="card">
+
+<label for="directorySearch">Search the directory</label>
+<input id="directorySearch" placeholder="Search gyms, trainers, skincare, clothing, equipment..." maxlength="150">
+
+<div class="filterbar" id="directoryFilters"></div>
+
+<div class="status" id="directoryStatus" role="status"></div>
+
+<div class="grid3" id="directoryGrid"></div>
+
+</div>
+</div>
+</section>
+
+<section class="section alt" id="partners">
+<div class="container">
+
+<div class="callout">
+<div class="grid2">
+
+<div>
+<span class="eyebrow">Grow with GymTan</span>
+<h2>Put Your Business <span class="gold">In the Spotlight</span></h2>
+<p>We welcome inquiries from gyms, fitness professionals, beauty brands, wellness businesses, equipment manufacturers, advertisers and potential strategic partners.</p>
+
+<div class="actions">
+<a class="btn primary" href="mailto:ALL4aim@hotmail.com?subject=GymTan.com%20Partnership%20Inquiry">Become a Partner</a>
+<a class="btn outline" href="mailto:ALL4aim@hotmail.com?subject=GymTan.com%20Advertising%20Inquiry">Advertise With Us</a>
+</div>
+</div>
+
+<div class="card">
+<h3>Submit Your Business</h3>
+
+<form id="listingForm">
+
+<div class="field">
+<label for="listingName">Business name</label>
+<input id="listingName" required maxlength="150">
+</div>
+
+<div class="field">
+<label for="listingCategory">Business category</label>
+<select id="listingCategory">
+<option>Gym or Fitness Center</option>
+<option>Personal Trainer</option>
+<option>Beauty or Sunless Tanning</option>
+<option>Fitness Equipment</option>
+<option>Activewear</option>
+<option>Wellness or Spa</option>
+<option>Travel or Resort</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="field">
+<label for="listingWebsite">Website</label>
+<input id="listingWebsite" type="url" placeholder="https://example.com" required>
+</div>
+
+<div class="field">
+<label for="listingLocation">City and country</label>
+<input id="listingLocation" required maxlength="150">
+</div>
+
+<div class="field">
+<label for="listingDescription">Business description</label>
+<textarea id="listingDescription" maxlength="1000" required></textarea>
+</div>
+
+<button type="submit" class="btn primary">Prepare Listing Email</button>
+</form>
+
+<p class="small" style="margin-top:15px">This opens your email application. Listings are not automatically published and remain subject to review.</p>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="network">
+<div class="container">
+
+<div class="heading">
+<span class="eyebrow">Discover more</span>
+<h2>Our Lifestyle <span class="gold">Network</span></h2>
+</div>
+
+<div class="grid4">
+
+<a class="network" href="https://www.v8l.com/" target="_blank" rel="noopener noreferrer"><strong>V8L.com</strong><span>Health and wellness resources.</span></a>
+
+<a class="network" href="https://www.4picks.com/" target="_blank" rel="noopener noreferrer"><strong>4Picks.com</strong><span>Your global pickleball destination.</span></a>
+
+<a class="network" href="https://www.golfmixer.com/" target="_blank" rel="noopener noreferrer"><strong>GolfMixer.com</strong><span>Discover the world of golf.</span></a>
+
+<a class="network" href="https://www.bowlstrike.com/" target="_blank" rel="noopener noreferrer"><strong>BowlStrike.com</strong><span>Everything bowling.</span></a>
+
+<a class="network" href="https://www.my90210.com/" target="_blank" rel="noopener noreferrer"><strong>My90210.com</strong><span>Beverly Hills lifestyle and beauty.</span></a>
+
+<a class="network" href="https://www.drcdm.com/" target="_blank" rel="noopener noreferrer"><strong>DrCDM.com</strong><span>Medical and dental resources.</span></a>
+
+<a class="network" href="https://www.mrclubs.com/" target="_blank" rel="noopener noreferrer"><strong>MrClubs.com</strong><span>Discover clubs and communities.</span></a>
+
+<a class="network" href="https://www.arubacam.com/" target="_blank" rel="noopener noreferrer"><strong>ArubaCam.com</strong><span>Discover Aruba.</span></a>
+
+<a class="network" href="https://www.vjmix.com/" target="_blank" rel="noopener noreferrer"><strong>VJmix.com</strong><span>Where music meets vision.</span></a>
+
+<a class="network" href="https://www.arrivetime.com/" target="_blank" rel="noopener noreferrer"><strong>ArriveTime.com</strong><span>Location and arrival tools.</span></a>
+
+<a class="network" href="https://www.0vegas.com/" target="_blank" rel="noopener noreferrer"><strong>0VEGAS.com</strong><span>Discover free Las Vegas experiences.</span></a>
+
+<a class="network" href="https://www.aplaceforbusiness.com/" target="_blank" rel="noopener noreferrer"><strong>AplaceForBusiness.com</strong><span>Digital business opportunities.</span></a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<a class="logo" href="#">GYM<span class="gold">TAN</span><small>.COM</small></a>
+<p style="margin-top:15px">Look Good. Feel Great. Live Better.</p>
+<p class="small">An independent global fitness, beauty, wellness and lifestyle information destination.</p>
+<button id="shareSite" class="btn secondary btn-small">Share GymTan.com</button>
+</div>
+
+<div>
+<h4>Fitness</h4>
+<a href="#locator">Gym Locator</a>
+<a href="#workouts">Workout Builder</a>
+<a href="#tools">Fitness Calculators</a>
+<a href="#fashion">Fitness Equipment</a>
+</div>
+
+<div>
+<h4>Lifestyle</h4>
+<a href="#beauty">Beauty & Sunless Tan</a>
+<a href="#nutrition">Nutrition</a>
+<a href="#wellness">Wellness</a>
+<a href="#travel">Fitness Travel</a>
+</div>
+
+<div>
+<h4>GymTan</h4>
+<a href="#news">Fitness News</a>
+<a href="#directory">Business Directory</a>
+<a href="#partners">Partnerships</a>
+<a href="mailto:ALL4aim@hotmail.com">Contact Us</a>
+<a href="#legal">Privacy & Disclosures</a>
+</div>
+
+</div>
+
+<div class="footer-bottom" id="legal">
+
+<details>
+<summary>Health and Medical Disclaimer</summary>
+<p>GymTan.com is an independent informational website and is not a medical provider, registered dietitian, dermatologist or personal training service. Information, calculators, workout suggestions and external resources are provided for general educational purposes and are not individualized medical advice, diagnosis or treatment. Consult qualified professionals about your circumstances. Seek emergency assistance for urgent medical concerns.</p>
+</details>
+
+<details>
+<summary>Tanning and Skin Health Disclaimer</summary>
+<p>GymTan.com does not represent ultraviolet tanning as safe or healthy. Exposure to ultraviolet radiation from sunlight and tanning beds increases skin cancer risk. Our beauty content emphasizes sunless cosmetic alternatives, responsible skincare and sun protection. Cosmetic products may cause adverse reactions and should be used according to their labels.</p>
+</details>
+
+<details>
+<summary>Privacy and Local Storage</summary>
+<p>No registration is required. Favorites, activity journal entries and cached headlines may be stored in your browser. Location access is optional and requested through your browser. Location information may be transmitted to external weather or mapping providers when you use those services. External providers have their own privacy policies. Hosting providers may maintain standard technical access logs. External fonts and images may transmit standard browser request information to their providers.</p>
+<p>GymTan.com does not operate a centralized personal fitness or medical records database. Local information may remain accessible to other users of the same browser profile.</p>
+<button id="clearLocalData" class="btn secondary btn-small" style="margin-top:15px">Clear GymTan Local Data</button>
+</details>
+
+<details>
+<summary>External Links, Advertising and Trademarks</summary>
+<p>External companies and websites are independently operated. Their inclusion does not imply sponsorship, endorsement, partnership or affiliation. All third-party trademarks belong to their respective owners. Any future sponsored placements or affiliate relationships should be clearly disclosed. GymTan.com does not guarantee third-party products, prices, services or availability.</p>
+</details>
+
+<details>
+<summary>Website Terms and Availability</summary>
+<p>This website is provided as an informational convenience without guarantees of accuracy, uninterrupted availability or suitability for a particular purpose. Verify important information independently. External weather, news, photography and search services may change or become unavailable. Business searches open third-party services rather than a proprietary live business database.</p>
+</details>
+
+<p style="margin-top:25px">© <span id="year"></span> GymTan.com. All rights reserved. Photography sourced from externally hosted Unsplash images.</p>
+
+</div>
+</div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="Back to top">↑</button>
+<div id="toast" class="toast hidden" role="status"></div>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+
+const storage = {
+get(key,fallback){
+try{
+const value=localStorage.getItem("gymtan_"+key);
+return value===null?fallback:JSON.parse(value);
+}catch(error){return fallback;}
+},
+set(key,value){
+try{
+localStorage.setItem("gymtan_"+key,JSON.stringify(value));
+return true;
+}catch(error){return false;}
+},
+remove(key){
+try{localStorage.removeItem("gymtan_"+key);}catch(error){}
+}
+};
+
+function escapeHTML(value){
+return String(value??"").replace(/[&<>"']/g,c=>({
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#39;"
+}[c]));
+}
+
+function safeURL(value){
+try{
+const url=new URL(value);
+return ["https:","http:"].includes(url.protocol)?url.href:null;
+}catch(error){return null;}
+}
+
+function localDate(){
+const now=new Date();
+return [
+now.getFullYear(),
+String(now.getMonth()+1).padStart(2,"0"),
+String(now.getDate()).padStart(2,"0")
+].join("-");
+}
+
+let toastTimeout;
+
+function toast(message){
+$("toast").textContent=message;
+$("toast").classList.remove("hidden");
+clearTimeout(toastTimeout);
+toastTimeout=setTimeout(()=>$("toast").classList.add("hidden"),3500);
+}
+
+async function copyText(text){
+if(!text){toast("Nothing to copy yet.");return;}
+try{
+await navigator.clipboard.writeText(text);
+toast("Copied successfully.");
+}catch(error){
+const field=document.createElement("textarea");
+field.value=text;
+field.style.position="fixed";
+field.style.opacity="0";
+document.body.appendChild(field);
+field.select();
+let copied=false;
+try{copied=document.execCommand("copy");}catch(error){}
+field.remove();
+toast(copied?"Copied successfully.":"Copy unavailable in this browser.");
+}
+}
+
+async function shareText(title,text,url){
+if(navigator.share){
+try{
+await navigator.share({title,text,url});
+return;
+}catch(error){
+if(error.name==="AbortError")return;
+}
+}
+await copyText([title,text,url].filter(Boolean).join("\n"));
+}
+
+async function fetchJSON(url,timeout=12000){
+const controller=new AbortController();
+const timer=setTimeout(()=>controller.abort(),timeout);
+try{
+const response=await fetch(url,{signal:controller.signal});
+if(!response.ok)throw new Error("Service unavailable");
+return await response.json();
+}finally{
+clearTimeout(timer);
+}
+}
+
+function getPosition(){
+return new Promise((resolve,reject)=>{
+if(!navigator.geolocation){
+reject(new Error("Location is not supported."));
+return;
+}
+navigator.geolocation.getCurrentPosition(
+position=>resolve({
+lat:position.coords.latitude,
+lon:position.coords.longitude
+}),
+reject,
+{enableHighAccuracy:false,timeout:12000,maximumAge:300000}
+);
+});
+}
+
+$("year").textContent=new Date().getFullYear();
+
+function updateClock(){
+$("clock").textContent=new Date().toLocaleString(undefined,{
+weekday:"short",
+month:"short",
+day:"numeric",
+hour:"numeric",
+minute:"2-digit",
+second:"2-digit"
+});
+}
+
+updateClock();
+setInterval(updateClock,1000);
+
+$("menuButton").addEventListener("click",()=>{
+const open=$("navigation").classList.toggle("open");
+$("menuButton").setAttribute("aria-expanded",String(open));
+});
+
+document.querySelectorAll("#navigation a").forEach(link=>{
+link.addEventListener("click",()=>{
+$("navigation").classList.remove("open");
+$("menuButton").setAttribute("aria-expanded","false");
+});
+});
+
+$("backTop").addEventListener("click",()=>{
+window.scrollTo({top:0,behavior:"smooth"});
+});
+
+$("shareSite").addEventListener("click",()=>{
+shareText(
+"GymTan.com",
+"Look Good. Feel Great. Live Better.",
+"https://gymtan.com/"
+);
+});
+
+/* BUSINESS SEARCH — NO SEARCH API REQUIRED */
+
+function showBusinessSearch(location,coordinates=null){
+const type=$("businessType").value;
+const place=location.trim()||"near me";
+const query=type+" "+place;
+const encoded=encodeURIComponent(query);
+
+let google="https://www.google.com/maps/search/?api=1&query="+encoded;
+let apple="https://maps.apple.com/?q="+encoded;
+let bing="https://www.bing.com/maps?q="+encoded;
+
+if(coordinates){
+const coordinateString=coordinates.lat.toFixed(5)+","+coordinates.lon.toFixed(5);
+google="https://www.google.com/maps/search/"+encodeURIComponent(type)+"/@"+coordinateString+",13z";
+apple="https://maps.apple.com/?q="+encodeURIComponent(type)+"&sll="+coordinateString;
+bing="https://www.bing.com/maps?q="+encodeURIComponent(type)+"&cp="+coordinates.lat+"~"+coordinates.lon+"&lvl=13";
+}
+
+$("googleMapLink").href=google;
+$("appleMapLink").href=apple;
+$("bingMapLink").href=bing;
+$("webSearchLink").href="https://www.google.com/search?q="+encoded;
+
+$("locatorTitle").textContent=type+" — "+place;
+$("locatorResults").classList.remove("hidden");
+$("locatorStatus").textContent="Search ready. Select a map provider to view current listings.";
+}
+
+$("locatorForm").addEventListener("submit",event=>{
+event.preventDefault();
+showBusinessSearch($("locationInput").value);
+});
+
+$("gpsButton").addEventListener("click",async()=>{
+$("gpsButton").disabled=true;
+$("locatorStatus").textContent="Requesting your location...";
+try{
+const coordinates=await getPosition();
+showBusinessSearch("near your current location",coordinates);
+}catch(error){
+showBusinessSearch($("locationInput").value);
+$("locatorStatus").textContent="GPS unavailable or permission denied. You can still search using a city, ZIP code or your map provider.";
+}finally{
+$("gpsButton").disabled=false;
+}
+});
+
+document.querySelectorAll("[data-find]").forEach(button=>{
+button.addEventListener("click",()=>{
+$("businessType").value=button.dataset.find;
+showBusinessSearch($("locationInput").value);
+$("locator").scrollIntoView({behavior:"smooth"});
+});
+});
+
+/* WORKOUT BUILDER */
+
+let workoutText="";
+
+const exercises={
+home:{
+strength:["Chair sit-to-stands","Wall or incline push-ups","Supported calf raises","Standing hip hinges","Gentle standing core bracing"],
+cardio:["Comfortable walking","Marching in place","Side steps","Low-impact step touches"],
+mobility:["Gentle shoulder circles","Supported ankle mobility","Comfortable hip mobility","Gentle upper-body rotation","Relaxed breathing"],
+balanced:["Comfortable walking","Chair sit-to-stands","Wall push-ups","Supported balance practice","Gentle mobility"]
+},
+gym:{
+strength:["Leg press with comfortable resistance","Seated chest press","Seated cable row","Supported calf raises","Light resistance core exercise"],
+cardio:["Treadmill walking","Stationary cycling","Elliptical at a comfortable pace"],
+mobility:["Easy stationary cycling","Gentle shoulder mobility","Supported hip mobility","Comfortable calf stretching"],
+balanced:["Treadmill walking","Leg press","Seated cable row","Seated chest press","Gentle mobility"]
+}
+};
+
+$("workoutForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const level=$("fitnessLevel").value;
+const goal=$("workoutGoal").value;
+const place=$("workoutPlace").value;
+const minutes=Number($("workoutMinutes").value);
+
+const warmup=Math.min(5,Math.floor(minutes/4));
+const cooldown=warmup;
+const main=minutes-warmup-cooldown;
+const moves=exercises[place][goal];
+
+const intensity={
+beginner:"Easy effort with frequent breaks. Start with one comfortable round.",
+intermediate:"Comfortable to moderate effort, with rest as needed.",
+advanced:"Use familiar movements and resistance appropriate to your experience. Maintain good technique."
+}[level];
+
+const lines=[
+"GYMTAN.COM WORKOUT",
+minutes+" minute "+goal+" session",
+"",
+"Warm-up: "+warmup+" minutes of gentle movement.",
+"Main session: "+main+" minutes, including rests.",
+...moves.map((move,index)=>(index+1)+". "+move),
+"",
+"Effort: "+intensity,
+"Cool-down: "+cooldown+" minutes of easy movement and relaxation.",
+"Adapt or omit any movement that is unsuitable for you.",
+"https://gymtan.com/"
+];
+
+workoutText=lines.join("\n");
+
+$("workoutOutput").innerHTML=
+'<div class="result-number">'+minutes+' min</div>'+
+'<p>'+escapeHTML(goal.toUpperCase())+' • '+escapeHTML(level)+'</p>'+
+'<strong>Warm-up: '+warmup+' minutes</strong>'+
+'<p>Begin with gentle movement.</p>'+
+'<strong>Main session: '+main+' minutes, including rests</strong>'+
+'<ol>'+moves.map(move=>'<li>'+escapeHTML(move)+'</li>').join("")+'</ol>'+
+'<p>'+escapeHTML(intensity)+'</p>'+
+'<strong>Cool-down: '+cooldown+' minutes</strong>'+
+'<p>Finish with easy movement. Do not force painful movements.</p>';
+});
+
+$("copyWorkout").addEventListener("click",()=>copyText(workoutText));
+
+$("shareWorkout").addEventListener("click",()=>{
+if(!workoutText){toast("Generate a workout first.");return;}
+shareText("My GymTan Workout",workoutText,"https://gymtan.com/");
+});
+
+/* BMI */
+
+$("bmiForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const weight=Number($("bmiWeight").value);
+const inches=Number($("heightFeet").value)*12+Number($("heightInches").value);
+
+if(!Number.isFinite(weight)||!Number.isFinite(inches)||weight<=0||inches<=0)return;
+
+const bmi=weight*0.45359237/Math.pow(inches*0.0254,2);
+
+let category="";
+
+if(bmi<18.5)category="Below standard adult reference range";
+else if(bmi<25)category="Standard adult reference range";
+else if(bmi<30)category="Above standard adult reference range";
+else category="Obesity screening range";
+
+$("bmiResult").innerHTML=
+'<div class="result-number">'+bmi.toFixed(1)+'</div>'+
+'<strong>'+escapeHTML(category)+'</strong>'+
+'<p class="small">BMI does not directly measure body fat, muscle mass, overall health or individual medical risk.</p>';
+});
+
+/* MAINTENANCE ENERGY ESTIMATE */
+
+$("calorieForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const age=Number($("calorieAge").value);
+const kg=Number($("calorieWeight").value)*0.45359237;
+const cm=Number($("calorieHeight").value)*2.54;
+const coefficient=Number($("calorieSex").value);
+const activity=Number($("activityLevel").value);
+
+const resting=10*kg+6.25*cm-5*age+coefficient;
+const maintenance=resting*activity;
+
+if(!Number.isFinite(maintenance)||maintenance<=0){
+$("calorieResult").textContent="Please check your measurements.";
+return;
+}
+
+$("calorieResult").innerHTML=
+'<div class="result-number">'+Math.round(maintenance).toLocaleString()+'</div>'+
+'<strong>Estimated maintenance calories per day</strong>'+
+'<p class="small">Estimated resting energy: '+Math.round(resting).toLocaleString()+' calories per day. This is an approximate calculation, not a prescribed intake.</p>';
+});
+
+/* WORKOUT TIMER */
+
+let timerInterval=null;
+let timerRemaining=60;
+let timerTotal=60;
+let timerDeadline=0;
+let timerRunning=false;
+
+function renderTimer(){
+const minutes=Math.floor(timerRemaining/60);
+const seconds=timerRemaining%60;
+$("timerDisplay").textContent=
+String(minutes).padStart(2,"0")+":"+
+String(seconds).padStart(2,"0");
+
+const percent=timerTotal>0?
+100*(1-timerRemaining/timerTotal):0;
+
+$("timerProgress").style.width=
+Math.max(0,Math.min(100,percent))+"%";
+}
+
+function resetTimer(){
+clearInterval(timerInterval);
+timerRunning=false;
+
+const minutes=Math.max(0,Math.min(120,Math.floor(Number($("timerMinutes").value)||0)));
+const seconds=Math.max(0,Math.min(59,Math.floor(Number($("timerSeconds").value)||0)));
+
+$("timerMinutes").value=minutes;
+$("timerSeconds").value=seconds;
+
+timerTotal=minutes*60+seconds;
+timerRemaining=timerTotal;
+
+$("timerStatus").textContent="Ready to begin.";
+renderTimer();
+}
+
+function timerTick(){
+timerRemaining=Math.max(0,Math.ceil((timerDeadline-Date.now())/1000));
+renderTimer();
+
+if(timerRemaining===0){
+clearInterval(timerInterval);
+timerRunning=false;
+$("timerStatus").textContent="Time completed!";
+toast("Your timer is complete.");
+}
+}
+
+$("startTimer").addEventListener("click",()=>{
+if(timerRunning)return;
+if(timerRemaining===0)resetTimer();
+if(timerRemaining===0){toast("Enter a timer duration.");return;}
+
+timerRunning=true;
+timerDeadline=Date.now()+timerRemaining*1000;
+$("timerStatus").textContent="Timer running...";
+timerInterval=setInterval(timerTick,200);
+timerTick();
+});
+
+$("pauseTimer").addEventListener("click",()=>{
+if(!timerRunning)return;
+timerTick();
+clearInterval(timerInterval);
+timerRunning=false;
+$("timerStatus").textContent=timerRemaining>0?"Paused.":"Time completed!";
+});
+
+$("resetTimer").addEventListener("click",resetTimer);
+$("timerMinutes").addEventListener("change",resetTimer);
+$("timerSeconds").addEventListener("change",resetTimer);
+
+renderTimer();
+
+/* PERSONAL ACTIVITY JOURNAL */
+
+let activityLog=storage.get("activity",[]);
+if(!Array.isArray(activityLog))activityLog=[];
+
+$("activityDate").value=localDate();
+
+function renderActivity(){
+const total=activityLog.reduce((sum,item)=>sum+(Number(item.minutes)||0),0);
+
+$("activityTotal").textContent=total.toLocaleString()+" minutes recorded";
+
+if(!activityLog.length){
+$("activityLog").innerHTML='<p class="small" style="margin-top:12px">No activities recorded yet.</p>';
+return;
+}
+
+$("activityLog").innerHTML=activityLog.slice().reverse().map(item=>
+'<div class="log-entry">'+
+'<div><strong>'+escapeHTML(item.name)+'</strong><br><span class="muted">'+escapeHTML(item.date)+'</span></div>'+
+'<span>'+escapeHTML(item.minutes)+' min</span>'+
+'<button class="btn secondary btn-small" data-delete-activity="'+escapeHTML(item.id)+'" aria-label="Delete activity">×</button>'+
+'</div>'
+).join("");
+}
+
+$("activityForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+if($("activityDate").value>localDate()){
+toast("Choose today or an earlier date.");
+return;
+}
+
+const item={
+id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),
+date:$("activityDate").value,
+name:$("activityName").value,
+minutes:Number($("activityMinutes").value)
+};
+
+activityLog.push(item);
+
+const saved=storage.set("activity",activityLog);
+renderActivity();
+$("activityMinutes").value="";
+toast(saved?"Activity saved.":"Activity added for this session only.");
+});
+
+$("activityLog").addEventListener("click",event=>{
+const button=event.target.closest("[data-delete-activity]");
+if(!button)return;
+activityLog=activityLog.filter(item=>item.id!==button.dataset.deleteActivity);
+storage.set("activity",activityLog);
+renderActivity();
+});
+
+$("clearActivity").addEventListener("click",()=>{
+if(!confirm("Clear all activity journal entries?"))return;
+activityLog=[];
+storage.remove("activity");
+renderActivity();
+toast("Activity journal cleared.");
+});
+
+$("exportActivity").addEventListener("click",()=>{
+if(!activityLog.length){toast("No activity to export.");return;}
+
+const rows=[
+"Date,Activity,Minutes",
+...activityLog.map(item=>[
+item.date,
+'"'+String(item.name).replace(/"/g,'""')+'"',
+item.minutes
+].join(","))
+];
+
+const blob=new Blob([rows.join("\n")],{type:"text/csv;charset=utf-8"});
+const url=URL.createObjectURL(blob);
+const link=document.createElement("a");
+link.href=url;
+link.download="GymTan-Activity-Journal.csv";
+document.body.appendChild(link);
+link.click();
+link.remove();
+setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+
+renderActivity();
+
+/* WEATHER AND UV */
+
+let weatherLocation=null;
+let fahrenheit=true;
+let weatherRequest=0;
+
+function weatherDescription(code){
+if(code===0)return "Clear";
+if(code===1||code===2)return "Partly cloudy";
+if(code===3)return "Overcast";
+if(code===45||code===48)return "Fog";
+if(code>=51&&code<=57)return "Drizzle";
+if(code>=61&&code<=67)return "Rain";
+if(code>=71&&code<=77)return "Snow";
+if(code>=80&&code<=82)return "Rain showers";
+if(code===85||code===86)return "Snow showers";
+if(code>=95)return "Thunderstorms";
+return "Current conditions";
+}
+
+function uvLabel(value){
+if(value===null||value===undefined||!Number.isFinite(Number(value)))return "Unavailable";
+if(value<3)return "Low";
+if(value<6)return "Moderate";
+if(value<8)return "High";
+if(value<11)return "Very high";
+return "Extreme";
+}
+
+async function geocodeLocation(query){
+const trimmed=query.trim();
+
+try{
+const url="https://geocoding-api.open-meteo.com/v1/search?name="+encodeURIComponent(trimmed)+"&count=5&language=en&format=json";
+const data=await fetchJSON(url,8000);
+
+if(data.results&&data.results.length){
+const item=data.results[0];
+return{
+lat:item.latitude,
+lon:item.longitude,
+name:[item.name,item.admin1,item.country].filter(Boolean).join(", ")
+};
+}
+}catch(error){}
+
+const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q="+encodeURIComponent(trimmed);
+
+const data=await fetchJSON(url,8000);
+
+if(!Array.isArray(data)||!data.length){
+throw new Error("Location not found");
+}
+
+return{
+lat:Number(data[0].lat),
+lon:Number(data[0].lon),
+name:data[0].display_name
+};
+}
+
+async function loadWeather(location){
+const request=++weatherRequest;
+
+$("weatherStatus").textContent="Loading current conditions...";
+$("weatherFallback").href="https://www.google.com/search?q="+encodeURIComponent("weather "+location.name);
+
+const units=fahrenheit?"fahrenheit":"celsius";
+const wind=fahrenheit?"mph":"kmh";
+
+const url="https://api.open-meteo.com/v1/forecast?latitude="+
+encodeURIComponent(location.lat)+
+"&longitude="+encodeURIComponent(location.lon)+
+"&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m"+
+"&daily=uv_index_max&forecast_days=1&timezone=auto"+
+"&temperature_unit="+units+"&wind_speed_unit="+wind;
+
+try{
+const data=await fetchJSON(url);
+
+if(request!==weatherRequest)return;
+
+if(!data.current)throw new Error("Weather unavailable");
+
+weatherLocation=location;
+
+const current=data.current;
+const uv=data.daily?.uv_index_max?.[0];
+const temperature=Math.round(current.temperature_2m);
+const symbol=fahrenheit?"°F":"°C";
+
+$("weatherOutput").innerHTML=
+'<h3>'+escapeHTML(location.name)+'</h3>'+
+'<div class="result-number">'+temperature+symbol+'</div>'+
+'<strong>'+escapeHTML(weatherDescription(current.weather_code))+'</strong>'+
+'<div class="log-entry"><span>Feels like</span><strong>'+Math.round(current.apparent_temperature)+symbol+'</strong></div>'+
+'<div class="log-entry"><span>Humidity</span><strong>'+escapeHTML(current.relative_humidity_2m)+'%</strong></div>'+
+'<div class="log-entry"><span>Wind</span><strong>'+escapeHTML(current.wind_speed_10m)+' '+wind+'</strong></div>'+
+'<div class="log-entry"><span>Precipitation</span><strong>'+escapeHTML(current.precipitation)+' mm</strong></div>'+
+'<div class="log-entry"><span>Daily maximum UV forecast</span><strong>'+escapeHTML(uv??"--")+' — '+escapeHTML(uvLabel(uv))+'</strong></div>';
+
+$("weatherStatus").textContent="Retrieved "+new Date().toLocaleTimeString()+" • Model-based conditions";
+
+$("liveWeather").textContent=temperature+symbol+" • "+weatherDescription(current.weather_code)+" • "+location.name;
+
+}catch(error){
+if(request!==weatherRequest)return;
+
+$("weatherStatus").textContent="Weather service unavailable. Use the external weather search below.";
+
+$("weatherOutput").innerHTML=
+'<h3>Weather temporarily unavailable</h3>'+
+'<p>Open the external weather search for current conditions.</p>';
+
+$("liveWeather").textContent="Weather: external search available";
+}
+}
+
+$("weatherForm").addEventListener("submit",async event=>{
+event.preventDefault();
+
+const query=$("weatherCity").value.trim();
+if(!query)return;
+
+const request=++weatherRequest;
+
+$("weatherFallback").href="https://www.google.com/search?q="+encodeURIComponent("weather "+query);
+
+$("weatherStatus").textContent="Finding your destination...";
+
+try{
+const location=await geocodeLocation(query);
+if(request!==weatherRequest)return;
+await loadWeather(location);
+}catch(error){
+if(request!==weatherRequest)return;
+$("weatherStatus").textContent="Location lookup unavailable. Use the external weather search.";
+$("weatherOutput").innerHTML='<p>No current weather data returned.</p>';
+}
+});
+
+$("weatherGPS").addEventListener("click",async()=>{
+$("weatherGPS").disabled=true;
+$("weatherStatus").textContent="Requesting location...";
+try{
+const location=await getPosition();
+await loadWeather({...location,name:"Your current location"});
+}catch(error){
+$("weatherStatus").textContent="GPS unavailable. Enter a city or use the external weather search.";
+}finally{
+$("weatherGPS").disabled=false;
+}
+});
+
+$("weatherUnits").addEventListener("click",()=>{
+fahrenheit=!fahrenheit;
+$("weatherUnits").textContent=fahrenheit?"Switch to °C":"Switch to °F";
+if(weatherLocation)loadWeather(weatherLocation);
+});
+
+setInterval(()=>{
+if(weatherLocation&&!document.hidden)loadWeather(weatherLocation);
+},600000);
+
+/* RECIPE SEARCH */
+
+$("recipeForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const query=$("recipeType").value+" recipes "+$("recipeIngredient").value.trim();
+
+$("recipeGoogle").href="https://www.google.com/search?q="+encodeURIComponent(query);
+$("recipeVideo").href="https://www.youtube.com/results?search_query="+encodeURIComponent(query);
+$("recipeResults").classList.remove("hidden");
+});
+
+/* PRODUCT SEARCH */
+
+$("productForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const query=$("productInput").value.trim();
+if(!query)return;
+
+$("shoppingLink").href="https://www.google.com/search?tbm=shop&q="+encodeURIComponent(query);
+$("amazonLink").href="https://www.amazon.com/s?k="+encodeURIComponent(query);
+$("reviewLink").href="https://www.google.com/search?q="+encodeURIComponent(query+" reviews");
+$("productResults").classList.remove("hidden");
+});
+
+/* TRAVEL SEARCH */
+
+function showTravelResults(query){
+$("travelGoogle").href="https://www.google.com/search?q="+encodeURIComponent(query);
+$("travelMaps").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query);
+$("travelResults").classList.remove("hidden");
+}
+
+$("travelForm").addEventListener("submit",event=>{
+event.preventDefault();
+showTravelResults($("travelType").value+" in "+$("travelLocation").value.trim());
+});
+
+document.querySelectorAll("[data-travel]").forEach(button=>{
+button.addEventListener("click",()=>{
+const query=button.dataset.travel;
+showTravelResults(query);
+$("travelResults").scrollIntoView({behavior:"smooth",block:"center"});
+});
+});
+
+/* NEWS FEED */
+
+let newsTopic="fitness wellness";
+let newsRequest=0;
+
+function renderNews(items){
+const valid=items.filter(item=>safeURL(item.link)&&item.title);
+
+$("newsGrid").innerHTML=valid.slice(0,12).map(item=>{
+const url=safeURL(item.link);
+const date=new Date(item.pubDate);
+const dateLabel=Number.isNaN(date.getTime())?"":date.toLocaleDateString();
+
+return '<article class="card news-card">'+
+'<span class="category">Fitness & Lifestyle News</span>'+
+'<span class="news-date">'+escapeHTML(dateLabel)+'</span>'+
+'<h3>'+escapeHTML(item.title)+'</h3>'+
+'<a href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">Read Original Article →</a>'+
+'</article>';
+}).join("");
+
+return valid.length;
+}
+
+function renderNewsFallback(){
+const sources=[
+["Google News","Current fitness and wellness headlines.","https://news.google.com/search?q="+encodeURIComponent(newsTopic)],
+["Health & Fitness Association","Fitness industry information.","https://www.healthandfitness.org/"],
+["ScienceDaily","Health and exercise research headlines.","https://www.sciencedaily.com/news/health_medicine/"],
+["American Academy of Dermatology","Skin health information and resources.","https://www.aad.org/public"]
+];
+
+$("newsGrid").innerHTML=sources.map(item=>
+'<article class="card news-card">'+
+'<span class="category">Direct News Resource</span>'+
+'<h3>'+escapeHTML(item[0])+'</h3>'+
+'<p>'+escapeHTML(item[1])+'</p>'+
+'<a href="'+escapeHTML(item[2])+'" target="_blank" rel="noopener noreferrer">Visit Source →</a>'+
+'</article>'
+).join("");
+}
+
+async function loadNews(){
+const request=++newsRequest;
+const topic=newsTopic;
+
+$("newsStatus").textContent="Retrieving headlines...";
+$("moreNews").href="https://news.google.com/search?q="+encodeURIComponent(topic);
+
+const rss="https://news.google.com/rss/search?q="+
+encodeURIComponent(topic+" when:14d")+
+"&hl=en-US&gl=US&ceid=US:en";
+
+try{
+const data=await fetchJSON(
+"https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(rss),
+12000
+);
+
+if(request!==newsRequest)return;
+
+if(data.status!=="ok"||!Array.isArray(data.items)||!data.items.length){
+throw new Error("Feed unavailable");
+}
+
+const items=data.items.map(item=>({
+title:item.title,
+link:item.link,
+pubDate:item.pubDate
+}));
+
+if(!renderNews(items))throw new Error("No valid articles");
+
+storage.set("news_"+topic,{time:Date.now(),items});
+
+$("newsStatus").textContent="Headlines retrieved "+new Date().toLocaleTimeString();
+
+}catch(error){
+if(request!==newsRequest)return;
+
+const cached=storage.get("news_"+topic,null);
+
+if(cached&&Array.isArray(cached.items)&&Date.now()-cached.time<86400000&&renderNews(cached.items)){
+$("newsStatus").textContent="Showing previously retrieved headlines from "+new Date(cached.time).toLocaleString();
+}else{
+renderNewsFallback();
+$("newsStatus").textContent="Automatic feed unavailable. Current news remains accessible through the direct source links.";
+}
+}
+}
+
+$("newsFilters").addEventListener("click",event=>{
+const button=event.target.closest("[data-topic]");
+if(!button)return;
+
+document.querySelectorAll("#newsFilters .filter").forEach(item=>item.classList.remove("active"));
+button.classList.add("active");
+newsTopic=button.dataset.topic;
+loadNews();
+});
+
+$("refreshNews").addEventListener("click",loadNews);
+
+setInterval(()=>{
+if(!document.hidden)loadNews();
+},900000);
+
+/* BUILT-IN SEARCHABLE DIRECTORY */
+
+const resources=[
+["Planet Fitness","Gyms","Fitness centers and gym memberships.","https://www.planetfitness.com/"],
+["Anytime Fitness","Gyms","Fitness clubs and gym membership information.","https://www.anytimefitness.com/"],
+["Life Time","Gyms","Health clubs, fitness and lifestyle facilities.","https://www.lifetime.life/"],
+["YMCA","Gyms","Community fitness, recreation and wellness.","https://www.ymca.org/"],
+["Gold's Gym","Gyms","Strength training and fitness clubs.","https://www.goldsgym.com/"],
+["LA Fitness","Gyms","Health clubs and exercise facilities.","https://www.lafitness.com/"],
+["Crunch Fitness","Gyms","Fitness clubs and group exercise.","https://www.crunch.com/"],
+["Equinox","Gyms","Premium fitness clubs and wellness.","https://www.equinox.com/"],
+["Orangetheory","Gyms","Group fitness training.","https://www.orangetheory.com/"],
+["PureGym","Gyms","Gym facilities and memberships.","https://www.puregym.com/"],
+["Basic-Fit","Gyms","European fitness club network.","https://www.basic-fit.com/"],
+["Fitness First","Gyms","International fitness club resources.","https://www.fitnessfirst.com/"],
+["American Council on Exercise","Training","Exercise education and professional resources.","https://www.acefitness.org/"],
+["NASM","Training","Personal training education and certifications.","https://www.nasm.org/"],
+["ACSM","Training","Sports medicine and exercise science.","https://www.acsm.org/"],
+["NSCA","Training","Strength and conditioning education.","https://www.nsca.com/"],
+["Yoga Alliance","Training","Yoga teacher and school resources.","https://www.yogaalliance.org/"],
+["Fitness Blender","Training","Online fitness workout resources.","https://www.fitnessblender.com/"],
+["Move Your Way","Training","Public physical activity guidance.","https://health.gov/moveyourway"],
+["Nike","Fashion","Athletic footwear and clothing.","https://www.nike.com/"],
+["Adidas","Fashion","Sportswear and athletic footwear.","https://www.adidas.com/"],
+["Lululemon","Fashion","Activewear and lifestyle clothing.","https://shop.lululemon.com/"],
+["Gymshark","Fashion","Fitness apparel and accessories.","https://www.gymshark.com/"],
+["Under Armour","Fashion","Athletic clothing and footwear.","https://www.underarmour.com/"],
+["New Balance","Fashion","Athletic shoes and apparel.","https://www.newbalance.com/"],
+["HOKA","Fashion","Running and walking footwear.","https://www.hoka.com/"],
+["Brooks","Fashion","Running shoes and apparel.","https://www.brooksrunning.com/"],
+["ASICS","Fashion","Athletic footwear and sportswear.","https://www.asics.com/"],
+["Puma","Fashion","Sports and lifestyle clothing.","https://www.puma.com/"],
+["Rogue Fitness","Equipment","Strength training equipment.","https://www.roguefitness.com/"],
+["Peloton","Equipment","Connected exercise equipment and classes.","https://www.onepeloton.com/"],
+["NordicTrack","Equipment","Home exercise equipment.","https://www.nordictrack.com/"],
+["Concept2","Equipment","Rowing and exercise equipment.","https://www.concept2.com/"],
+["BowFlex","Equipment","Home fitness products.","https://www.bowflex.com/"],
+["DICK'S Sporting Goods","Equipment","Sporting goods and exercise equipment.","https://www.dickssportinggoods.com/"],
+["Decathlon","Equipment","Sports equipment and apparel.","https://www.decathlon.com/"],
+["Garmin","Technology","Fitness watches and activity technology.","https://www.garmin.com/"],
+["Fitbit","Technology","Activity tracking and wearable technology.","https://www.fitbit.com/"],
+["Strava","Technology","Activity tracking and sports communities.","https://www.strava.com/"],
+["Apple Fitness","Technology","Fitness and exercise technology.","https://www.apple.com/apple-fitness-plus/"],
+["WHOOP","Technology","Wearable fitness and recovery tracking.","https://www.whoop.com/"],
+["Sephora","Beauty","Cosmetics, beauty and skincare.","https://www.sephora.com/"],
+["Ulta Beauty","Beauty","Beauty products and skincare.","https://www.ulta.com/"],
+["CeraVe","Beauty","Skincare products.","https://www.cerave.com/"],
+["Neutrogena","Beauty","Skincare and sun protection products.","https://www.neutrogena.com/"],
+["St. Tropez","Sunless Tan","Cosmetic self-tanning products.","https://www.sttropeztan.com/"],
+["Bondi Sands","Sunless Tan","Sunless tanning and skincare products.","https://bondisands.com/"],
+["Isle of Paradise","Sunless Tan","Cosmetic self-tanning products.","https://theisleofparadise.com/"],
+["FDA Sunless Tanning","Sunless Tan","Consumer information about sunless tanning.","https://www.fda.gov/cosmetics/cosmetic-products/sunless-tanners-bronzers"],
+["American Academy of Dermatology","Beauty","Dermatology and skin health information.","https://www.aad.org/public"],
+["Skin Cancer Foundation","Beauty","Skin cancer prevention education.","https://www.skincancer.org/"],
+["MyPlate","Nutrition","General nutrition and food guidance.","https://www.myplate.gov/"],
+["Nutrition.gov","Nutrition","Government nutrition resources.","https://www.nutrition.gov/"],
+["USDA FoodData Central","Nutrition","Food composition information.","https://fdc.nal.usda.gov/"],
+["EatRight","Nutrition","Nutrition education and dietitian resources.","https://www.eatright.org/"],
+["V8L","Wellness","Health and wellness information.","https://www.v8l.com/"],
+["CDC Physical Activity","Wellness","Public health activity information.","https://www.cdc.gov/physical-activity/"],
+["World Health Organization","Wellness","Global public health resources.","https://www.who.int/"],
+["NCCIH","Wellness","Complementary health information.","https://www.nccih.nih.gov/"],
+["Headspace","Wellness","Meditation and mindfulness resources.","https://www.headspace.com/"],
+["Calm","Wellness","Relaxation and meditation resources.","https://www.calm.com/"],
+["Canyon Ranch","Travel","Wellness resort experiences.","https://www.canyonranch.com/"],
+["Miraval Resorts","Travel","Wellness resorts and retreats.","https://www.miravalresorts.com/"],
+["Six Senses","Travel","Resort and wellness experiences.","https://www.sixsenses.com/"],
+["4Picks","Lifestyle","Pickleball resources and recreational activity.","https://www.4picks.com/"],
+["GolfMixer","Lifestyle","Golf resources and recreation.","https://www.golfmixer.com/"],
+["BowlStrike","Lifestyle","Bowling resources and recreation.","https://www.bowlstrike.com/"],
+["My90210","Lifestyle","Beverly Hills lifestyle resources.","https://www.my90210.com/"],
+["VJmix","Lifestyle","Music, video and entertainment.","https://www.vjmix.com/"],
+["MrClubs","Lifestyle","Clubs and community resources.","https://www.mrclubs.com/"]
+].map((item,index)=>({
+id:String(index+1),
+name:item[0],
+category:item[1],
+description:item[2],
+url:item[3]
+}));
+
+let favorites=storage.get("favorites",[]);
+if(!Array.isArray(favorites))favorites=[];
+
+let directoryCategory="All";
+
+const categories=[
+"All",
+...new Set(resources.map(item=>item.category)),
+"Favorites"
+];
+
+$("directoryFilters").innerHTML=categories.map(category=>
+'<button class="filter '+(category==="All"?"active":"")+'" data-category="'+escapeHTML(category)+'">'+escapeHTML(category)+'</button>'
+).join("");
+
+function renderDirectory(){
+const query=$("directorySearch").value.trim().toLowerCase();
+
+const results=resources.filter(item=>{
+const categoryMatch=
+directoryCategory==="All"||
+directoryCategory===item.category||
+(directoryCategory==="Favorites"&&favorites.includes(item.id));
+
+const haystack=(item.name+" "+item.category+" "+item.description).toLowerCase();
+
+return categoryMatch&&query.split(/\s+/).every(word=>haystack.includes(word));
+});
+
+$("directoryStatus").textContent=results.length+" of "+resources.length+" resources displayed.";
+
+if(!results.length){
+$("directoryGrid").innerHTML='<div class="result"><h3>No matching resources</h3><p>Try another search term or select All.</p></div>';
+return;
+}
+
+$("directoryGrid").innerHTML=results.map(item=>{
+const saved=favorites.includes(item.id);
+
+return '<article class="card resource">'+
+'<button class="favorite '+(saved?"saved":"")+'" data-favorite="'+item.id+'" aria-label="'+(saved?"Remove favorite":"Save favorite")+'" aria-pressed="'+saved+'">'+(saved?"★":"☆")+'</button>'+
+'<span class="category">'+escapeHTML(item.category)+'</span>'+
+'<h3>'+escapeHTML(item.name)+'</h3>'+
+'<p>'+escapeHTML(item.description)+'</p>'+
+'<a class="btn secondary btn-small" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Visit Website →</a>'+
+'</article>';
+}).join("");
+}
+
+$("directorySearch").addEventListener("input",renderDirectory);
+
+$("directoryFilters").addEventListener("click",event=>{
+const button=event.target.closest("[data-category]");
+if(!button)return;
+
+directoryCategory=button.dataset.category;
+
+document.querySelectorAll("#directoryFilters .filter").forEach(item=>item.classList.remove("active"));
+button.classList.add("active");
+
+renderDirectory();
+});
+
+$("directoryGrid").addEventListener("click",event=>{
+const button=event.target.closest("[data-favorite]");
+if(!button)return;
+
+const id=button.dataset.favorite;
+
+if(favorites.includes(id)){
+favorites=favorites.filter(value=>value!==id);
+}else{
+favorites.push(id);
+}
+
+const saved=storage.set("favorites",favorites);
+renderDirectory();
+
+if(!saved)toast("Favorite changed for this session only.");
+});
+
+renderDirectory();
+
+/* DAILY PICKS */
+
+let lastDailyDate="";
+
+function renderDaily(){
+const date=localDate();
+
+if(lastDailyDate===date)return;
+lastDailyDate=date;
+
+const day=Math.floor(Date.UTC(
+new Date().getFullYear(),
+new Date().getMonth(),
+new Date().getDate()
+)/86400000);
+
+const groups=["Gyms","Beauty","Training","Wellness"];
+
+$("dailyDate").textContent=new Date().toLocaleDateString(undefined,{
+weekday:"long",
+month:"long",
+day:"numeric",
+year:"numeric"
+});
+
+$("dailyGrid").innerHTML=groups.map((category,index)=>{
+const group=resources.filter(item=>item.category===category);
+const item=group[(day+index*3)%group.length];
+
+return '<article class="card resource">'+
+'<span class="category">Daily '+escapeHTML(category)+' Pick</span>'+
+'<h3>'+escapeHTML(item.name)+'</h3>'+
+'<p>'+escapeHTML(item.description)+'</p>'+
+'<a class="btn primary btn-small" href="'+escapeHTML(item.url)+'" target="_blank" rel="noopener noreferrer">Discover →</a>'+
+'</article>';
+}).join("");
+}
+
+renderDaily();
+setInterval(renderDaily,60000);
+
+/* BUSINESS SUBMISSIONS */
+
+$("listingForm").addEventListener("submit",event=>{
+event.preventDefault();
+
+const body=[
+"GymTan.com Business Listing Submission",
+"",
+"Business: "+$("listingName").value,
+"Category: "+$("listingCategory").value,
+"Website: "+$("listingWebsite").value,
+"Location: "+$("listingLocation").value,
+"",
+"Description:",
+$("listingDescription").value,
+"",
+"Please review this business for inclusion in the GymTan.com directory."
+].join("\n");
+
+window.location.href=
+"mailto:ALL4aim@hotmail.com?subject="+
+encodeURIComponent("GymTan.com Business Listing")+
+"&body="+encodeURIComponent(body);
+});
+
+/* PRIVACY CONTROLS */
+
+$("clearLocalData").addEventListener("click",()=>{
+if(!confirm("Clear your GymTan favorites, activity journal and cached headlines from this browser?"))return;
+
+try{
+Object.keys(localStorage).filter(key=>key.startsWith("gymtan_")).forEach(key=>localStorage.removeItem(key));
+}catch(error){}
+
+favorites=[];
+activityLog=[];
+
+renderDirectory();
+renderActivity();
+toast("GymTan local data cleared.");
+});
+
+/* IMAGE FALLBACKS */
+
+document.querySelectorAll("img").forEach(image=>{
+image.addEventListener("error",()=>{
+if(image.dataset.fallback)return;
+image.dataset.fallback="true";
+
+const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600"><defs><linearGradient id="g"><stop stop-color="#101010"/><stop offset="1" stop-color="#665035"/></linearGradient></defs><rect width="1000" height="600" fill="url(#g)"/><circle cx="850" cy="100" r="180" fill="#e9bc78" opacity=".12"/><path d="M0 520L1000 160" stroke="#e9bc78" stroke-width="2" opacity=".3"/><text x="500" y="290" fill="#e9bc78" font-size="76" font-family="Arial" font-weight="bold" text-anchor="middle">GYMTAN.COM</text><text x="500" y="350" fill="#ffffff" font-size="26" font-family="Arial" text-anchor="middle">LOOK GOOD. FEEL GREAT. LIVE BETTER.</text></svg>';
+
+image.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
+});
+});
+
+/* INITIALIZATION */
+
+loadNews();
+
+</script>
+
+</body>
+</html>
